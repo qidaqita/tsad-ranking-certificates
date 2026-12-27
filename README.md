@@ -44,3 +44,47 @@ python -I -S -B review/quantized.py runs/Z05/tsb.json resolution.csv
 These are five local offline implementations of published methods, fitted before label evaluation. The 60 channels have 18 distinct label vectors. The panel is not 60 independent replications. The resolution check requires the exact reference digest and compares all 126 rows. In [resolution.csv](resolution.csv), lower and upper are confirmation costs, inf denotes no feasible cost under that bound, and additive_valid tests the actual chosen plan. Agreement of the two bounds settles the minimum even when both are infinite.
 
 This release includes NAB proof examples and optional TSB reconstruction. It excludes the manuscript, raw records, original score files and industrial case-study tables. See [NOTICE.md](NOTICE.md).
+
+
+## Verification update 1.0.1
+
+The earlier guide referred to a counting check missing from the distribution.
+The new [count audit](review/check_counts.py) starts from the public rational tables.
+It enumerates both families of eleven-lock plans, finds the first non-win by
+change count, and tests every possible additional lock under that cap and
+again with no cap. It checks the stored sets of qualifying event IDs and the
+exact leads at the preceding cap, the first failing cap and no cap.
+The rank and endpoint checks remain separate. All checks use the same recorded
+files, without claiming fresh evidence or an empirical probability of error.
+
+The default suite now runs the counting audit and a second diagnostic of label
+domains. For persistent outputs run the following commands in the release root.
+Use new output directories.
+
+~~~sh
+python -I -S -B review/check_counts.py
+python -I -S -B review/nab_domains.py nab_output
+~~~
+
+The latter computes three strict decisions per NAB setting. The ordered case
+uses paired extrema from verified local tables. The free case keeps the
+mandatory core and permits arbitrary binary labels within the remaining
+envelope, shared across the two detectors in each comparison. A confirmed
+event has zero radius. The interval case compares separate raw AUROC
+extremes on the ordered domains. The two relaxations need not be ordered.
+The JSON contains exact rational witnesses, per-rival gaps and exclusion
+trees for cheaper budgets. The CSV rounds only for display. The first feasible
+plan at a given budget can differ from another optimum.
+
+After the optional TSB-AD-U steps through Z03, an additional diagnostic is available.
+
+~~~sh
+python -I -S -B review/smd_weights.py runs smd_output
+~~~
+
+This compares equal file weights with equal total weight per distinct nominal
+label vector on the SMD subset. Files remain independently adjustable and locks
+are charged per file event. The groups need not be independent incidents.
+Both diagnostics are retrospective. Neither changes the original design or
+requires downloading new inputs for the default suite. Do not upload the
+optional external inputs or regenerated per-file records with a software copy.
