@@ -1,0 +1,60 @@
+{
+  "reductions": {
+    "q1_w5": {
+      "cover": 1,
+      "no_cover": 0,
+      "tested_subsets": 2,
+      "P": 1001,
+      "fixed_files": 11
+    },
+    "q1_w10": {
+      "cover": 1,
+      "no_cover": 0,
+      "tested_subsets": 2,
+      "P": 1001,
+      "fixed_files": 11
+    },
+    "q2_w5": {
+      "cover": 34435,
+      "no_cover": 21147,
+      "tested_subsets": 1091872,
+      "P": 7436429,
+      "fixed_files": 17
+    },
+    "q2_w10": {
+      "cover": 34435,
+      "no_cover": 21147,
+      "tested_subsets": 1091872,
+      "P": 7436429,
+      "fixed_files": 17
+    },
+    "q3_w5": {
+      "cover": 1,
+      "no_cover": 1,
+      "tested_subsets": 57,
+      "P": 247357937827,
+      "fixed_files": 30
+    },
+    "q3_w10": {
+      "cover": 1,
+      "no_cover": 1,
+      "tested_subsets": 57,
+      "P": 247357937827,
+      "fixed_files": 30
+    }
+  },
+  "rounding": {
+    "rejected": 4310,
+    "endpoint_rejections": 440,
+    "unknown": 3058,
+    "confirmed": 780
+  },
+  "counts": {
+    "permutations_checked": 17916,
+    "direct_aucs": 98538,
+    "constant_files_checked": 5456,
+    "triple_files_checked": 54,
+    "scaled_budget_checks": 582,
+    "sorting_budget_checks": 194
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+review/macro_check.json
+review/macro_check_sets.tsv
+regenerated.json
+external/tsb/*.zip
+external/tsb/*.csv
+runs/Z*/
+article/*.pdf
+article/build/

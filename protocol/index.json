@@ -1,0 +1,160 @@
+[
+  {
+    "file": "protocol/plan.md",
+    "records": [
+      {
+        "field": "hashes",
+        "record": "protocol/W_inputs.json",
+        "utc": "2026-12-26T11:25:00.515796+00:00"
+      }
+    ],
+    "sha256": "c1ed08cdc98e42911ab0a01776d47f56223159a918be512b7c92f74226a9ac85"
+  },
+  {
+    "file": "external/care/fixed-settings.md",
+    "records": [
+      {
+        "field": "hashes",
+        "record": "protocol/W_inputs.json",
+        "utc": "2026-12-26T11:25:00.515796+00:00"
+      }
+    ],
+    "sha256": "a3c0e2c90cf30cce1369754b4645be24d4836afd01a004fd7a5dcbb3b7173c6e"
+  },
+  {
+    "file": "protocol/W_amend.md",
+    "records": [
+      {
+        "field": "sha256",
+        "record": "protocol/W_amend.json",
+        "utc": "2026-12-26T11:37:12.993056+00:00"
+      }
+    ],
+    "sha256": "aadcc4b823a611e056406e3f37d5afbaad48ba9a4a7003331f2a31dd38c8fbd6"
+  },
+  {
+    "file": "protocol/X_plan.md",
+    "records": [
+      {
+        "field": "evaluation",
+        "record": "protocol/X_freeze.json",
+        "utc": "2026-12-26T11:47:26.280112+00:00"
+      }
+    ],
+    "sha256": "be5d5595083b403eeda64faf492cc6839381b3cd4ca719afd7dadcfb0600ff17"
+  },
+  {
+    "file": "protocol/X_evaluation.md",
+    "records": [
+      {
+        "field": "evaluation",
+        "record": "protocol/X_freeze.json",
+        "utc": "2026-12-26T11:47:26.280112+00:00"
+      }
+    ],
+    "sha256": "9e46ddbef2e33c5986695e301eb1b80b70d7389c648c40a6fc78b94fcab90a21"
+  },
+  {
+    "file": "external/spark/scoring.md",
+    "records": [
+      {
+        "field": "evaluation",
+        "record": "protocol/X_freeze.json",
+        "utc": "2026-12-26T11:47:26.280112+00:00"
+      }
+    ],
+    "sha256": "d208806128faeeab9722a04d1ec2cb15af3ca443935be932d3d847c8bd8533d1"
+  },
+  {
+    "file": "protocol/X_amend.md",
+    "records": [
+      {
+        "field": "scoring",
+        "record": "protocol/X_amend.json",
+        "utc": "2026-12-26T12:00:07.624425+00:00"
+      }
+    ],
+    "sha256": "7f184114b9db9d963a13ae77ecdce0f05289a780fc07c2d6675ae6df4d5f4c45"
+  },
+  {
+    "file": "protocol/tsb.md",
+    "records": [
+      {
+        "field": "inputs",
+        "record": "runs/Z01/start.json",
+        "utc": "2026-12-26T15:16:03.021873+00:00"
+      },
+      {
+        "field": "inputs",
+        "record": "runs/Z02/start.json",
+        "utc": "2026-12-26T15:22:08.844764+00:00"
+      },
+      {
+        "field": "inputs",
+        "record": "runs/Z03/start.json",
+        "utc": "2026-12-26T15:24:41.252442+00:00"
+      }
+    ],
+    "sha256": "9642be13abc34d39fb6db96bc6d7f0b992a5eb31c465542d6ef64e8c0f8e543e"
+  },
+  {
+    "file": "protocol/linked.md",
+    "records": [
+      {
+        "field": "inputs",
+        "record": "runs/Z06/start.json",
+        "utc": "2026-12-26T16:01:26.974108+00:00"
+      }
+    ],
+    "sha256": "02bc4f36553b59461f874ca970a2c58c096cd3c0b1a043d882d2b50773c47912"
+  },
+  {
+    "file": "protocol/decision_audit.md",
+    "records": [
+      {
+        "field": "inputs",
+        "record": "runs/I02/start.json",
+        "utc": "2026-12-26T14:59:37.828797+00:00"
+      },
+      {
+        "field": "inputs",
+        "record": "runs/M01/start.json",
+        "utc": "2026-12-26T15:05:14.826672+00:00"
+      }
+    ],
+    "sha256": "9690e6b5f522b87d03084e64b11453050df3c3022c49bff1b8a8fb7791c436f0"
+  },
+  {
+    "file": "protocol/change-count.md",
+    "records": [
+      {
+        "field": "inputs",
+        "record": "runs/F01/start.json",
+        "utc": "2026-12-26T16:33:04.077756+00:00"
+      }
+    ],
+    "sha256": "1fc4c4aa6d5fe874415ad63418b606a4007ad855368096eb6beb515c3c3a5f98"
+  },
+  {
+    "file": "protocol/repair.md",
+    "records": [
+      {
+        "field": "inputs",
+        "record": "runs/F02/start.json",
+        "utc": "2026-12-26T16:39:20.243011+00:00"
+      }
+    ],
+    "sha256": "613f006c5c7709131ad7154b80da4fe51dc9afc6e5afd4900445942869d78342"
+  },
+  {
+    "file": "protocol/cap-greedy.md",
+    "records": [
+      {
+        "field": "inputs",
+        "record": "runs/GV04/start.json",
+        "utc": "2026-12-26T17:21:59.667599+00:00"
+      }
+    ],
+    "sha256": "9ffa3807cefaf05fe4247cc1db120fb0299fc0d1d416493abfcb0d34f1428a1d"
+  }
+]
